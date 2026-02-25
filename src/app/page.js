@@ -42,8 +42,8 @@ export default function Home() {
           </div>
 
           <h1 className="reveal delay-100 font-syne text-6xl sm:text-7xl md:text-8xl font-black leading-none tracking-tighter mb-6">
-            <span className="block text-white">Find the right</span>
-            <span className="block text-gradient">lawyer. Win your case.</span>
+            <span className="block text-white">Find the right lawyer.</span>
+            <span className="block text-gradient">Win your case.</span>
           </h1>
 
           <p className="reveal delay-200 text-lg md:text-xl text-white/50 max-w-2xl mx-auto leading-relaxed font-light mb-12">
